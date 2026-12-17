@@ -15,6 +15,11 @@
       "id": "fr_contes",
       "title": "Contes pour Enfants",
       "count": 70
+    },
+    {
+      "id": "fr_poemes",
+      "title": "Poèmes pour Enfants",
+      "count": 60
     }
   ],
   "tracks": [
@@ -1849,6 +1854,486 @@
       "audio": "fr_contes/fr_contes_0216.mp3",
       "text": "fr_contes/fr_contes_0216.txt",
       "size_kb": 3790
+    },
+    {
+      "id": "fr_poemes_0240",
+      "title": "10 - L'Éternité",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0240.mp3",
+      "text": "fr_poemes/fr_poemes_0240.txt",
+      "size_kb": 404
+    },
+    {
+      "id": "fr_poemes_0234",
+      "title": "04 - Le Chat botté",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0234.mp3",
+      "text": "fr_poemes/fr_poemes_0234.txt",
+      "size_kb": 1374
+    },
+    {
+      "id": "fr_poemes_0238",
+      "title": "08 - La Demeure en juillet",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0238.mp3",
+      "text": "fr_poemes/fr_poemes_0238.txt",
+      "size_kb": 572
+    },
+    {
+      "id": "fr_poemes_0237",
+      "title": "07 - Colloque sentimental",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0237.mp3",
+      "text": "fr_poemes/fr_poemes_0237.txt",
+      "size_kb": 587
+    },
+    {
+      "id": "fr_poemes_0233",
+      "title": "03 - Chant d'automne",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0233.mp3",
+      "text": "fr_poemes/fr_poemes_0233.txt",
+      "size_kb": 1398
+    },
+    {
+      "id": "fr_poemes_0231",
+      "title": "01 - Ceux qui sont amoureux",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0231.mp3",
+      "text": "fr_poemes/fr_poemes_0231.txt",
+      "size_kb": 524
+    },
+    {
+      "id": "fr_poemes_0242",
+      "title": "12 - La Flûte qui s'est tue",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0242.mp3",
+      "text": "fr_poemes/fr_poemes_0242.txt",
+      "size_kb": 955
+    },
+    {
+      "id": "fr_poemes_0232",
+      "title": "02 - Chanson pour être chantée",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0232.mp3",
+      "text": "fr_poemes/fr_poemes_0232.txt",
+      "size_kb": 1640
+    },
+    {
+      "id": "fr_poemes_0241",
+      "title": "11 - La Fausse sagesse",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0241.mp3",
+      "text": "fr_poemes/fr_poemes_0241.txt",
+      "size_kb": 657
+    },
+    {
+      "id": "fr_poemes_0235",
+      "title": "05 - Le Christ aux oliviers",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0235.mp3",
+      "text": "fr_poemes/fr_poemes_0235.txt",
+      "size_kb": 2415
+    },
+    {
+      "id": "fr_poemes_0236",
+      "title": "06 - Les Cinq sens",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0236.mp3",
+      "text": "fr_poemes/fr_poemes_0236.txt",
+      "size_kb": 1706
+    },
+    {
+      "id": "fr_poemes_0239",
+      "title": "09 - Les Deux compagnons",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0239.mp3",
+      "text": "fr_poemes/fr_poemes_0239.txt",
+      "size_kb": 1464
+    },
+    {
+      "id": "fr_poemes_0243",
+      "title": "13 - Harmonie du soir",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0243.mp3",
+      "text": "fr_poemes/fr_poemes_0243.txt",
+      "size_kb": 626
+    },
+    {
+      "id": "fr_poemes_0244",
+      "title": "14 - Laissez dormir mon cœur !",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0244.mp3",
+      "text": "fr_poemes/fr_poemes_0244.txt",
+      "size_kb": 853
+    },
+    {
+      "id": "fr_poemes_0247",
+      "title": "17 - Le Paresseux",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0247.mp3",
+      "text": "fr_poemes/fr_poemes_0247.txt",
+      "size_kb": 492
+    },
+    {
+      "id": "fr_poemes_0245",
+      "title": "15 - Ne me regarde pas",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0245.mp3",
+      "text": "fr_poemes/fr_poemes_0245.txt",
+      "size_kb": 990
+    },
+    {
+      "id": "fr_poemes_0254",
+      "title": "24 - Soir d'Hiver",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0254.mp3",
+      "text": "fr_poemes/fr_poemes_0254.txt",
+      "size_kb": 512
+    },
+    {
+      "id": "fr_poemes_0250",
+      "title": "20 - Recueillement",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0250.mp3",
+      "text": "fr_poemes/fr_poemes_0250.txt",
+      "size_kb": 692
+    },
+    {
+      "id": "fr_poemes_0248",
+      "title": "18 - Quand le ciel bas et lourd pèse comme un couvercle",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0248.mp3",
+      "text": "fr_poemes/fr_poemes_0248.txt",
+      "size_kb": 853
+    },
+    {
+      "id": "fr_poemes_0251",
+      "title": "21 - Regrets",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0251.mp3",
+      "text": "fr_poemes/fr_poemes_0251.txt",
+      "size_kb": 1491
+    },
+    {
+      "id": "fr_poemes_0246",
+      "title": "16 - Nouvel an",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0246.mp3",
+      "text": "fr_poemes/fr_poemes_0246.txt",
+      "size_kb": 1034
+    },
+    {
+      "id": "fr_poemes_0249",
+      "title": "19 - Quand vous serez bien vieille",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0249.mp3",
+      "text": "fr_poemes/fr_poemes_0249.txt",
+      "size_kb": 642
+    },
+    {
+      "id": "fr_poemes_0252",
+      "title": "22 - Roses du Soir",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0252.mp3",
+      "text": "fr_poemes/fr_poemes_0252.txt",
+      "size_kb": 572
+    },
+    {
+      "id": "fr_poemes_0253",
+      "title": "23 - Le Samedi au village",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0253.mp3",
+      "text": "fr_poemes/fr_poemes_0253.txt",
+      "size_kb": 1059
+    },
+    {
+      "id": "fr_poemes_0255",
+      "title": "25 - Tempête et calme",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0255.mp3",
+      "text": "fr_poemes/fr_poemes_0255.txt",
+      "size_kb": 2546
+    },
+    {
+      "id": "fr_poemes_0257",
+      "title": "Les Cinq doigts de la main",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0257.mp3",
+      "text": "fr_poemes/fr_poemes_0257.txt",
+      "size_kb": 614
+    },
+    {
+      "id": "fr_poemes_0258",
+      "title": "Complainte amoureuse",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0258.mp3",
+      "text": "fr_poemes/fr_poemes_0258.txt",
+      "size_kb": 540
+    },
+    {
+      "id": "fr_poemes_0256",
+      "title": "Chanson",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0256.mp3",
+      "text": "fr_poemes/fr_poemes_0256.txt",
+      "size_kb": 917
+    },
+    {
+      "id": "fr_poemes_0265",
+      "title": "En sourdine",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0265.mp3",
+      "text": "fr_poemes/fr_poemes_0265.txt",
+      "size_kb": 492
+    },
+    {
+      "id": "fr_poemes_0263",
+      "title": "Enivrez-vous",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0263.mp3",
+      "text": "fr_poemes/fr_poemes_0263.txt",
+      "size_kb": 545
+    },
+    {
+      "id": "fr_poemes_0266",
+      "title": "Heureux qui comme Ulysse",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0266.mp3",
+      "text": "fr_poemes/fr_poemes_0266.txt",
+      "size_kb": 525
+    },
+    {
+      "id": "fr_poemes_0262",
+      "title": "L'lve sorcier",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0262.mp3",
+      "text": "fr_poemes/fr_poemes_0262.txt",
+      "size_kb": 1648
+    },
+    {
+      "id": "fr_poemes_0260",
+      "title": "Consolation M. Du Prier...",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0260.mp3",
+      "text": "fr_poemes/fr_poemes_0260.txt",
+      "size_kb": 1846
+    },
+    {
+      "id": "fr_poemes_0264",
+      "title": "Enivrez-vous",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0264.mp3",
+      "text": "fr_poemes/fr_poemes_0264.txt",
+      "size_kb": 538
+    },
+    {
+      "id": "fr_poemes_0259",
+      "title": "La Complainte du fromage",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0259.mp3",
+      "text": "fr_poemes/fr_poemes_0259.txt",
+      "size_kb": 2454
+    },
+    {
+      "id": "fr_poemes_0267",
+      "title": "L'on verra s'arrter le mobile du monde",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0267.mp3",
+      "text": "fr_poemes/fr_poemes_0267.txt",
+      "size_kb": 523
+    },
+    {
+      "id": "fr_poemes_0261",
+      "title": "coutez. Je suis Jean...",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0261.mp3",
+      "text": "fr_poemes/fr_poemes_0261.txt",
+      "size_kb": 662
+    },
+    {
+      "id": "fr_poemes_0268",
+      "title": "Lorsque la douce nuit",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0268.mp3",
+      "text": "fr_poemes/fr_poemes_0268.txt",
+      "size_kb": 1225
+    },
+    {
+      "id": "fr_poemes_0277",
+      "title": "Vers dors",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0277.mp3",
+      "text": "fr_poemes/fr_poemes_0277.txt",
+      "size_kb": 729
+    },
+    {
+      "id": "fr_poemes_0269",
+      "title": "Madeleine et Marie",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0269.mp3",
+      "text": "fr_poemes/fr_poemes_0269.txt",
+      "size_kb": 880
+    },
+    {
+      "id": "fr_poemes_0275",
+      "title": "Le Roi de Thul",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0275.mp3",
+      "text": "fr_poemes/fr_poemes_0275.txt",
+      "size_kb": 645
+    },
+    {
+      "id": "fr_poemes_0272",
+      "title": "Ophlie",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0272.mp3",
+      "text": "fr_poemes/fr_poemes_0272.txt",
+      "size_kb": 1167
+    },
+    {
+      "id": "fr_poemes_0270",
+      "title": "L'Occident",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0270.mp3",
+      "text": "fr_poemes/fr_poemes_0270.txt",
+      "size_kb": 1259
+    },
+    {
+      "id": "fr_poemes_0273",
+      "title": "Le Papillon",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0273.mp3",
+      "text": "fr_poemes/fr_poemes_0273.txt",
+      "size_kb": 1402
+    },
+    {
+      "id": "fr_poemes_0276",
+      "title": "Le Temps a laiss son manteau",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0276.mp3",
+      "text": "fr_poemes/fr_poemes_0276.txt",
+      "size_kb": 352
+    },
+    {
+      "id": "fr_poemes_0271",
+      "title": "Oceano nox",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0271.mp3",
+      "text": "fr_poemes/fr_poemes_0271.txt",
+      "size_kb": 1325
+    },
+    {
+      "id": "fr_poemes_0274",
+      "title": "Premier amour",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0274.mp3",
+      "text": "fr_poemes/fr_poemes_0274.txt",
+      "size_kb": 1466
+    },
+    {
+      "id": "fr_poemes_0279",
+      "title": "La Voie Lactee",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0279.mp3",
+      "text": "fr_poemes/fr_poemes_0279.txt",
+      "size_kb": 747
+    },
+    {
+      "id": "fr_poemes_0280",
+      "title": "Se voir le plus possible et s'aimer seulement",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0280.mp3",
+      "text": "fr_poemes/fr_poemes_0280.txt",
+      "size_kb": 593
+    },
+    {
+      "id": "fr_poemes_0282",
+      "title": "Chant 1 - strophe 02",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0282.mp3",
+      "text": "fr_poemes/fr_poemes_0282.txt",
+      "size_kb": 908
+    },
+    {
+      "id": "fr_poemes_0278",
+      "title": "La Veuve Indienne",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0278.mp3",
+      "text": "fr_poemes/fr_poemes_0278.txt",
+      "size_kb": 1742
+    },
+    {
+      "id": "fr_poemes_0283",
+      "title": "Chant 1 - strophe 03",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0283.mp3",
+      "text": "fr_poemes/fr_poemes_0283.txt",
+      "size_kb": 976
+    },
+    {
+      "id": "fr_poemes_0284",
+      "title": "Chant 1 - strophe 04",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0284.mp3",
+      "text": "fr_poemes/fr_poemes_0284.txt",
+      "size_kb": 894
+    },
+    {
+      "id": "fr_poemes_0281",
+      "title": "Chant 1 - strophe 01",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0281.mp3",
+      "text": "fr_poemes/fr_poemes_0281.txt",
+      "size_kb": 1872
+    },
+    {
+      "id": "fr_poemes_0285",
+      "title": "Chant 1 - strophe 05",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0285.mp3",
+      "text": "fr_poemes/fr_poemes_0285.txt",
+      "size_kb": 2529
+    },
+    {
+      "id": "fr_poemes_0287",
+      "title": "Chant 1 - strophe 07",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0287.mp3",
+      "text": "fr_poemes/fr_poemes_0287.txt",
+      "size_kb": 2474
+    },
+    {
+      "id": "fr_poemes_0286",
+      "title": "Chant 1 - strophe 06",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0286.mp3",
+      "text": "fr_poemes/fr_poemes_0286.txt",
+      "size_kb": 3374
+    },
+    {
+      "id": "fr_poemes_0288",
+      "title": "Chant 1 - strophe 08",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0288.mp3",
+      "text": "fr_poemes/fr_poemes_0288.txt",
+      "size_kb": 4711
+    },
+    {
+      "id": "fr_poemes_0289",
+      "title": "Chant 1 - strophe 09",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0289.mp3",
+      "text": "fr_poemes/fr_poemes_0289.txt",
+      "size_kb": 9027
+    },
+    {
+      "id": "fr_poemes_0290",
+      "title": "Chant 1 - strophe 10",
+      "genre": "fr_poemes",
+      "audio": "fr_poemes/fr_poemes_0290.mp3",
+      "text": "fr_poemes/fr_poemes_0290.txt",
+      "size_kb": 3056
     }
   ]
 }
