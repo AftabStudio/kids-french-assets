@@ -1,0 +1,644 @@
+{
+  "version": 1,
+  "genres": [
+    {
+      "id": "fr_comptines",
+      "title": "Comptines et Chansons",
+      "count": 79
+    }
+  ],
+  "tracks": [
+    {
+      "id": "fr_comptines_0008",
+      "title": "onethwothri",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0008.mp3",
+      "text": "fr_comptines/fr_comptines_0008.txt",
+      "size_kb": 594
+    },
+    {
+      "id": "fr_comptines_0002",
+      "title": "delphine_dora-polyepoupy",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0002.mp3",
+      "text": "fr_comptines/fr_comptines_0002.txt",
+      "size_kb": 1683
+    },
+    {
+      "id": "fr_comptines_0010",
+      "title": "seeakiilaaa",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0010.mp3",
+      "text": "fr_comptines/fr_comptines_0010.txt",
+      "size_kb": 1181
+    },
+    {
+      "id": "fr_comptines_0003",
+      "title": "indesea",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0003.mp3",
+      "text": "fr_comptines/fr_comptines_0003.txt",
+      "size_kb": 1081
+    },
+    {
+      "id": "fr_comptines_0004",
+      "title": "iknowsurprise",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0004.mp3",
+      "text": "fr_comptines/fr_comptines_0004.txt",
+      "size_kb": 1040
+    },
+    {
+      "id": "fr_comptines_0007",
+      "title": "atsouilakindosa",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0007.mp3",
+      "text": "fr_comptines/fr_comptines_0007.txt",
+      "size_kb": 751
+    },
+    {
+      "id": "fr_comptines_0005",
+      "title": "ainosat",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0005.mp3",
+      "text": "fr_comptines/fr_comptines_0005.txt",
+      "size_kb": 1182
+    },
+    {
+      "id": "fr_comptines_0012",
+      "title": "sushishao",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0012.mp3",
+      "text": "fr_comptines/fr_comptines_0012.txt",
+      "size_kb": 833
+    },
+    {
+      "id": "fr_comptines_0011",
+      "title": "tchoutchou",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0011.mp3",
+      "text": "fr_comptines/fr_comptines_0011.txt",
+      "size_kb": 1416
+    },
+    {
+      "id": "fr_comptines_0006",
+      "title": "Isuicide",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0006.mp3",
+      "text": "fr_comptines/fr_comptines_0006.txt",
+      "size_kb": 993
+    },
+    {
+      "id": "fr_comptines_0009",
+      "title": "ladiyaochoupala",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0009.mp3",
+      "text": "fr_comptines/fr_comptines_0009.txt",
+      "size_kb": 2436
+    },
+    {
+      "id": "fr_comptines_0013",
+      "title": "iaaa",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0013.mp3",
+      "text": "fr_comptines/fr_comptines_0013.txt",
+      "size_kb": 1172
+    },
+    {
+      "id": "fr_comptines_0015",
+      "title": "secret garden",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0015.mp3",
+      "text": "fr_comptines/fr_comptines_0015.txt",
+      "size_kb": 1312
+    },
+    {
+      "id": "fr_comptines_0019",
+      "title": "paliapampa",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0019.mp3",
+      "text": "fr_comptines/fr_comptines_0019.txt",
+      "size_kb": 742
+    },
+    {
+      "id": "fr_comptines_0016",
+      "title": "roatchou",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0016.mp3",
+      "text": "fr_comptines/fr_comptines_0016.txt",
+      "size_kb": 889
+    },
+    {
+      "id": "fr_comptines_0017",
+      "title": "torltorlo",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0017.mp3",
+      "text": "fr_comptines/fr_comptines_0017.txt",
+      "size_kb": 947
+    },
+    {
+      "id": "fr_comptines_0018",
+      "title": "Ican'tseeyes",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0018.mp3",
+      "text": "fr_comptines/fr_comptines_0018.txt",
+      "size_kb": 1996
+    },
+    {
+      "id": "fr_comptines_0020",
+      "title": "tialapattu",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0020.mp3",
+      "text": "fr_comptines/fr_comptines_0020.txt",
+      "size_kb": 1246
+    },
+    {
+      "id": "fr_comptines_0021",
+      "title": "alaya",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0021.mp3",
+      "text": "fr_comptines/fr_comptines_0021.txt",
+      "size_kb": 1528
+    },
+    {
+      "id": "fr_comptines_0014",
+      "title": "pistakola",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0014.mp3",
+      "text": "fr_comptines/fr_comptines_0014.txt",
+      "size_kb": 974
+    },
+    {
+      "id": "fr_comptines_0023",
+      "title": "La chanson de Hansi",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0023.mp3",
+      "text": "fr_comptines/fr_comptines_0023.txt",
+      "size_kb": 1203
+    },
+    {
+      "id": "fr_comptines_0022",
+      "title": "Elle s'appelle pas",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0022.mp3",
+      "text": "fr_comptines/fr_comptines_0022.txt",
+      "size_kb": 3810
+    },
+    {
+      "id": "fr_comptines_0025",
+      "title": "Phébus et Hortense",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0025.mp3",
+      "text": "fr_comptines/fr_comptines_0025.txt",
+      "size_kb": 3003
+    },
+    {
+      "id": "fr_comptines_0024",
+      "title": "Nicole",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0024.mp3",
+      "text": "fr_comptines/fr_comptines_0024.txt",
+      "size_kb": 2635
+    },
+    {
+      "id": "fr_comptines_0027",
+      "title": "Rivets Allah",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0027.mp3",
+      "text": "fr_comptines/fr_comptines_0027.txt",
+      "size_kb": 2713
+    },
+    {
+      "id": "fr_comptines_0029",
+      "title": "H.v.H.",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0029.mp3",
+      "text": "fr_comptines/fr_comptines_0029.txt",
+      "size_kb": 3772
+    },
+    {
+      "id": "fr_comptines_0026",
+      "title": "Blanche Neige",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0026.mp3",
+      "text": "fr_comptines/fr_comptines_0026.txt",
+      "size_kb": 3722
+    },
+    {
+      "id": "fr_comptines_0028",
+      "title": "Die in the Wild Hills",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0028.mp3",
+      "text": "fr_comptines/fr_comptines_0028.txt",
+      "size_kb": 6467
+    },
+    {
+      "id": "fr_comptines_0031",
+      "title": "Le grand orchestre d'Emile Choucrouttier",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0031.mp3",
+      "text": "fr_comptines/fr_comptines_0031.txt",
+      "size_kb": 5128
+    },
+    {
+      "id": "fr_comptines_0034",
+      "title": "Les Jeunes Dieux chantent Trouve la chute",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0034.mp3",
+      "text": "fr_comptines/fr_comptines_0034.txt",
+      "size_kb": 3616
+    },
+    {
+      "id": "fr_comptines_0033",
+      "title": "Lou Reed ® Store",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0033.mp3",
+      "text": "fr_comptines/fr_comptines_0033.txt",
+      "size_kb": 4965
+    },
+    {
+      "id": "fr_comptines_0032",
+      "title": "Les Insecticides Hallucinogènes chantent Le Corbeau et l'Escarbot",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0032.mp3",
+      "text": "fr_comptines/fr_comptines_0032.txt",
+      "size_kb": 4693
+    },
+    {
+      "id": "fr_comptines_0030",
+      "title": "L'euripidesque",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0030.mp3",
+      "text": "fr_comptines/fr_comptines_0030.txt",
+      "size_kb": 3650
+    },
+    {
+      "id": "fr_comptines_0036",
+      "title": "Charles Henri Murat chante Croix Morand",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0036.mp3",
+      "text": "fr_comptines/fr_comptines_0036.txt",
+      "size_kb": 4230
+    },
+    {
+      "id": "fr_comptines_0037",
+      "title": "Les Rébus Rouges chantent Désensibilisation",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0037.mp3",
+      "text": "fr_comptines/fr_comptines_0037.txt",
+      "size_kb": 2057
+    },
+    {
+      "id": "fr_comptines_0035",
+      "title": "Dominique B chante Les plus belles comptines enfantines",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0035.mp3",
+      "text": "fr_comptines/fr_comptines_0035.txt",
+      "size_kb": 2802
+    },
+    {
+      "id": "fr_comptines_0040",
+      "title": "Bonus track",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0040.mp3",
+      "text": "fr_comptines/fr_comptines_0040.txt",
+      "size_kb": 1495
+    },
+    {
+      "id": "fr_comptines_0039",
+      "title": "Front 243 chante Destruction Practise Dark Vader Again",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0039.mp3",
+      "text": "fr_comptines/fr_comptines_0039.txt",
+      "size_kb": 3952
+    },
+    {
+      "id": "fr_comptines_0038",
+      "title": "Dead Can Sleep Too",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0038.mp3",
+      "text": "fr_comptines/fr_comptines_0038.txt",
+      "size_kb": 1935
+    },
+    {
+      "id": "fr_comptines_0041",
+      "title": "[LCL12]_Berceuses_du_monde_pour_petit_ange_-_01_Wiegenlied",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0041.mp3",
+      "text": "fr_comptines/fr_comptines_0041.txt",
+      "size_kb": 1875
+    },
+    {
+      "id": "fr_comptines_0043",
+      "title": "[LCL12]_Berceuses_du_monde_pour_petit_ange_-_03_Ninna_nanna",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0043.mp3",
+      "text": "fr_comptines/fr_comptines_0043.txt",
+      "size_kb": 1618
+    },
+    {
+      "id": "fr_comptines_0042",
+      "title": "[LCL12]_Berceuses_du_monde_pour_petit_ange_-_02_Anninnia",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0042.mp3",
+      "text": "fr_comptines/fr_comptines_0042.txt",
+      "size_kb": 1667
+    },
+    {
+      "id": "fr_comptines_0044",
+      "title": "[LCL12]_Berceuses_du_monde_pour_petit_ange_-_04_Nantsu",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0044.mp3",
+      "text": "fr_comptines/fr_comptines_0044.txt",
+      "size_kb": 1414
+    },
+    {
+      "id": "fr_comptines_0046",
+      "title": "[LCL12]_Berceuses_du_monde_pour_petit_ange_-_06_Beli buba",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0046.mp3",
+      "text": "fr_comptines/fr_comptines_0046.txt",
+      "size_kb": 682
+    },
+    {
+      "id": "fr_comptines_0049",
+      "title": "Koman sa va doudou ? (Comment ça va doudou ?)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0049.mp3",
+      "text": "fr_comptines/fr_comptines_0049.txt",
+      "size_kb": 1923
+    },
+    {
+      "id": "fr_comptines_0048",
+      "title": "Bômbô sigarety (Bonbons cigarettes)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0048.mp3",
+      "text": "fr_comptines/fr_comptines_0048.txt",
+      "size_kb": 1461
+    },
+    {
+      "id": "fr_comptines_0045",
+      "title": "[LCL12]_Berceuses_du_monde_pour_petit_ange_-_05_Bonne nuit",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0045.mp3",
+      "text": "fr_comptines/fr_comptines_0045.txt",
+      "size_kb": 1687
+    },
+    {
+      "id": "fr_comptines_0051",
+      "title": "Raivo",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0051.mp3",
+      "text": "fr_comptines/fr_comptines_0051.txt",
+      "size_kb": 2209
+    },
+    {
+      "id": "fr_comptines_0047",
+      "title": "Nankaiza i Margerity (Où est Marguerite ?)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0047.mp3",
+      "text": "fr_comptines/fr_comptines_0047.txt",
+      "size_kb": 3322
+    },
+    {
+      "id": "fr_comptines_0050",
+      "title": "Iza iry ambony iry? (Qui es tu, là haut?)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0050.mp3",
+      "text": "fr_comptines/fr_comptines_0050.txt",
+      "size_kb": 2368
+    },
+    {
+      "id": "fr_comptines_0052",
+      "title": "Oio ndeha hianatra izahay (On va à l’école)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0052.mp3",
+      "text": "fr_comptines/fr_comptines_0052.txt",
+      "size_kb": 2301
+    },
+    {
+      "id": "fr_comptines_0054",
+      "title": "Zaho anie dia zazakely (Je suis un gentil petit garçon)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0054.mp3",
+      "text": "fr_comptines/fr_comptines_0054.txt",
+      "size_kb": 2323
+    },
+    {
+      "id": "fr_comptines_0053",
+      "title": "Mandihiza rahitsikitsika (Danse, crécerelle)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0053.mp3",
+      "text": "fr_comptines/fr_comptines_0053.txt",
+      "size_kb": 2296
+    },
+    {
+      "id": "fr_comptines_0055",
+      "title": "Lalao e lalao a",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0055.mp3",
+      "text": "fr_comptines/fr_comptines_0055.txt",
+      "size_kb": 2037
+    },
+    {
+      "id": "fr_comptines_0057",
+      "title": "Amina",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0057.mp3",
+      "text": "fr_comptines/fr_comptines_0057.txt",
+      "size_kb": 1672
+    },
+    {
+      "id": "fr_comptines_0056",
+      "title": "Harendrina (Le lampion)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0056.mp3",
+      "text": "fr_comptines/fr_comptines_0056.txt",
+      "size_kb": 1461
+    },
+    {
+      "id": "fr_comptines_0060",
+      "title": "Jereo anie ty gidro (Regarde le lémurien)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0060.mp3",
+      "text": "fr_comptines/fr_comptines_0060.txt",
+      "size_kb": 1643
+    },
+    {
+      "id": "fr_comptines_0061",
+      "title": "Mamaivay (J’ai mal aux pieds)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0061.mp3",
+      "text": "fr_comptines/fr_comptines_0061.txt",
+      "size_kb": 1034
+    },
+    {
+      "id": "fr_comptines_0059",
+      "title": "Iny hono izy (L’oiseau blanc)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0059.mp3",
+      "text": "fr_comptines/fr_comptines_0059.txt",
+      "size_kb": 2795
+    },
+    {
+      "id": "fr_comptines_0062",
+      "title": "Zaza madio (L’enfant propre)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0062.mp3",
+      "text": "fr_comptines/fr_comptines_0062.txt",
+      "size_kb": 2010
+    },
+    {
+      "id": "fr_comptines_0064",
+      "title": "Alina Masina (Sainte nuit)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0064.mp3",
+      "text": "fr_comptines/fr_comptines_0064.txt",
+      "size_kb": 2463
+    },
+    {
+      "id": "fr_comptines_0063",
+      "title": "Tia zaza (Les petits enfants)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0063.mp3",
+      "text": "fr_comptines/fr_comptines_0063.txt",
+      "size_kb": 2209
+    },
+    {
+      "id": "fr_comptines_0066",
+      "title": "2 - LES ETOILES",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0066.mp3",
+      "text": "fr_comptines/fr_comptines_0066.txt",
+      "size_kb": 3687
+    },
+    {
+      "id": "fr_comptines_0058",
+      "title": "Tao an-tsahan’i Betlehema (À Bethlehem)",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0058.mp3",
+      "text": "fr_comptines/fr_comptines_0058.txt",
+      "size_kb": 4829
+    },
+    {
+      "id": "fr_comptines_0065",
+      "title": "1 - CIRCÉ",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0065.mp3",
+      "text": "fr_comptines/fr_comptines_0065.txt",
+      "size_kb": 5224
+    },
+    {
+      "id": "fr_comptines_0067",
+      "title": "3 - COLCHIQUES DANS LES PRÉS",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0067.mp3",
+      "text": "fr_comptines/fr_comptines_0067.txt",
+      "size_kb": 4702
+    },
+    {
+      "id": "fr_comptines_0068",
+      "title": "4 - ELENDË",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0068.mp3",
+      "text": "fr_comptines/fr_comptines_0068.txt",
+      "size_kb": 3058
+    },
+    {
+      "id": "fr_comptines_0072",
+      "title": "8 - POÉSIENNE",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0072.mp3",
+      "text": "fr_comptines/fr_comptines_0072.txt",
+      "size_kb": 2794
+    },
+    {
+      "id": "fr_comptines_0071",
+      "title": "7 - IRENE et L'ELANTANA",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0071.mp3",
+      "text": "fr_comptines/fr_comptines_0071.txt",
+      "size_kb": 7429
+    },
+    {
+      "id": "fr_comptines_0070",
+      "title": "6 - FRÈRE JACQUES",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0070.mp3",
+      "text": "fr_comptines/fr_comptines_0070.txt",
+      "size_kb": 3291
+    },
+    {
+      "id": "fr_comptines_0073",
+      "title": "9 - THE STARS",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0073.mp3",
+      "text": "fr_comptines/fr_comptines_0073.txt",
+      "size_kb": 3855
+    },
+    {
+      "id": "fr_comptines_0074",
+      "title": "10 - VOYAGE LOINTAIN - orchestré",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0074.mp3",
+      "text": "fr_comptines/fr_comptines_0074.txt",
+      "size_kb": 4213
+    },
+    {
+      "id": "fr_comptines_0069",
+      "title": "5 - VOYAGE LOINTAIN - Harpe seule",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0069.mp3",
+      "text": "fr_comptines/fr_comptines_0069.txt",
+      "size_kb": 4019
+    },
+    {
+      "id": "fr_comptines_0075",
+      "title": "11 - PIROUETTE CACAHUÈTE",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0075.mp3",
+      "text": "fr_comptines/fr_comptines_0075.txt",
+      "size_kb": 4942
+    },
+    {
+      "id": "fr_comptines_0076",
+      "title": "Cinq Comptines Pour Chant Et Onze Instruments",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0076.mp3",
+      "text": "fr_comptines/fr_comptines_0076.txt",
+      "size_kb": 8104
+    },
+    {
+      "id": "fr_comptines_0079",
+      "title": "Quatour A Clavier - Fileuse",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0079.mp3",
+      "text": "fr_comptines/fr_comptines_0079.txt",
+      "size_kb": 3916
+    },
+    {
+      "id": "fr_comptines_0077",
+      "title": "Quatour A Clavier - Allegro Moderato",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0077.mp3",
+      "text": "fr_comptines/fr_comptines_0077.txt",
+      "size_kb": 7414
+    },
+    {
+      "id": "fr_comptines_0078",
+      "title": "Quatour A Clavier - Intermezzo",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0078.mp3",
+      "text": "fr_comptines/fr_comptines_0078.txt",
+      "size_kb": 6312
+    },
+    {
+      "id": "fr_comptines_0080",
+      "title": "Quatour A Clavier - Recitativo e Finale",
+      "genre": "fr_comptines",
+      "audio": "fr_comptines/fr_comptines_0080.mp3",
+      "text": "fr_comptines/fr_comptines_0080.txt",
+      "size_kb": 9899
+    }
+  ]
+}
