@@ -5,6 +5,11 @@
       "id": "fr_comptines",
       "title": "Comptines et Chansons",
       "count": 79
+    },
+    {
+      "id": "fr_fables",
+      "title": "Fables de La Fontaine",
+      "count": 80
     }
   ],
   "tracks": [
@@ -639,6 +644,646 @@
       "audio": "fr_comptines/fr_comptines_0080.mp3",
       "text": "fr_comptines/fr_comptines_0080.txt",
       "size_kb": 9899
+    },
+    {
+      "id": "fr_fables_0083",
+      "title": "03 - Le Loup plaidant contre le Renard par-devant le Singe",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0083.mp3",
+      "text": "fr_fables/fr_fables_0083.txt",
+      "size_kb": 768
+    },
+    {
+      "id": "fr_fables_0085",
+      "title": "05 - La Chauve-Souris et les deux Belettes",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0085.mp3",
+      "text": "fr_fables/fr_fables_0085.txt",
+      "size_kb": 1147
+    },
+    {
+      "id": "fr_fables_0081",
+      "title": "01 - Contre ceux qui ont le gout difficile",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0081.mp3",
+      "text": "fr_fables/fr_fables_0081.txt",
+      "size_kb": 1768
+    },
+    {
+      "id": "fr_fables_0091",
+      "title": "11 - Le Lion et le Rat",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0091.mp3",
+      "text": "fr_fables/fr_fables_0091.txt",
+      "size_kb": 678
+    },
+    {
+      "id": "fr_fables_0087",
+      "title": "07 - La Lice et sa Compagne",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0087.mp3",
+      "text": "fr_fables/fr_fables_0087.txt",
+      "size_kb": 756
+    },
+    {
+      "id": "fr_fables_0094",
+      "title": "14 - Le Lievre et les Grenouilles",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0094.mp3",
+      "text": "fr_fables/fr_fables_0094.txt",
+      "size_kb": 1160
+    },
+    {
+      "id": "fr_fables_0093",
+      "title": "13 - L'Astrologue qui se laisse tomber dans un puit",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0093.mp3",
+      "text": "fr_fables/fr_fables_0093.txt",
+      "size_kb": 1538
+    },
+    {
+      "id": "fr_fables_0096",
+      "title": "16 - Le Corbeau voulant imiter l'Aigle",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0096.mp3",
+      "text": "fr_fables/fr_fables_0096.txt",
+      "size_kb": 963
+    },
+    {
+      "id": "fr_fables_0095",
+      "title": "15 - Le Coq et le Renard",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0095.mp3",
+      "text": "fr_fables/fr_fables_0095.txt",
+      "size_kb": 1033
+    },
+    {
+      "id": "fr_fables_0097",
+      "title": "17 - Le Paon se plaignant a Junon",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0097.mp3",
+      "text": "fr_fables/fr_fables_0097.txt",
+      "size_kb": 952
+    },
+    {
+      "id": "fr_fables_0098",
+      "title": "18 - La Chatte metarmorphosee en Femme",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0098.mp3",
+      "text": "fr_fables/fr_fables_0098.txt",
+      "size_kb": 1174
+    },
+    {
+      "id": "fr_fables_0099",
+      "title": "19 - Le Lion et l'Ane chassant",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0099.mp3",
+      "text": "fr_fables/fr_fables_0099.txt",
+      "size_kb": 972
+    },
+    {
+      "id": "fr_fables_0100",
+      "title": "20 - Testament explique par Esope",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0100.mp3",
+      "text": "fr_fables/fr_fables_0100.txt",
+      "size_kb": 2295
+    },
+    {
+      "id": "fr_fables_0101",
+      "title": "01 - Le bÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ»cheron et Mercure",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0101.mp3",
+      "text": "fr_fables/fr_fables_0101.txt",
+      "size_kb": 2309
+    },
+    {
+      "id": "fr_fables_0102",
+      "title": "02 - Le pot de terre et le pot de fer",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0102.mp3",
+      "text": "fr_fables/fr_fables_0102.txt",
+      "size_kb": 970
+    },
+    {
+      "id": "fr_fables_0103",
+      "title": "03 - Le petit poisson et le pÃÂÃÂÃÂÃÂªcheur",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0103.mp3",
+      "text": "fr_fables/fr_fables_0103.txt",
+      "size_kb": 998
+    },
+    {
+      "id": "fr_fables_0106",
+      "title": "06 - La vieille et les deux servantes",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0106.mp3",
+      "text": "fr_fables/fr_fables_0106.txt",
+      "size_kb": 1135
+    },
+    {
+      "id": "fr_fables_0104",
+      "title": "04 - Les oreilles du liÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¨vre",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0104.mp3",
+      "text": "fr_fables/fr_fables_0104.txt",
+      "size_kb": 918
+    },
+    {
+      "id": "fr_fables_0105",
+      "title": "05 - Le renard ayant la queue coupÃÂÃÂÃÂÃÂ©e",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0105.mp3",
+      "text": "fr_fables/fr_fables_0105.txt",
+      "size_kb": 875
+    },
+    {
+      "id": "fr_fables_0107",
+      "title": "07 - Le satyre et le passant",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0107.mp3",
+      "text": "fr_fables/fr_fables_0107.txt",
+      "size_kb": 878
+    },
+    {
+      "id": "fr_fables_0108",
+      "title": "08 - Le cheval et le loup",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0108.mp3",
+      "text": "fr_fables/fr_fables_0108.txt",
+      "size_kb": 1229
+    },
+    {
+      "id": "fr_fables_0109",
+      "title": "09 - Le laboureur et ses enfants",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0109.mp3",
+      "text": "fr_fables/fr_fables_0109.txt",
+      "size_kb": 855
+    },
+    {
+      "id": "fr_fables_0110",
+      "title": "10 - La montagne qui accouche",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0110.mp3",
+      "text": "fr_fables/fr_fables_0110.txt",
+      "size_kb": 616
+    },
+    {
+      "id": "fr_fables_0111",
+      "title": "11 - La Fortune et le jeune enfant",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0111.mp3",
+      "text": "fr_fables/fr_fables_0111.txt",
+      "size_kb": 923
+    },
+    {
+      "id": "fr_fables_0112",
+      "title": "12 - Les mÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©decins",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0112.mp3",
+      "text": "fr_fables/fr_fables_0112.txt",
+      "size_kb": 613
+    },
+    {
+      "id": "fr_fables_0114",
+      "title": "14 - L'ÃÂÃÂÃÂÃÂ¢ne portant des reliques",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0114.mp3",
+      "text": "fr_fables/fr_fables_0114.txt",
+      "size_kb": 558
+    },
+    {
+      "id": "fr_fables_0113",
+      "title": "13 - La poule aux oeufs d'or",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0113.mp3",
+      "text": "fr_fables/fr_fables_0113.txt",
+      "size_kb": 612
+    },
+    {
+      "id": "fr_fables_0115",
+      "title": "15 - Le cerf et la vigne",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0115.mp3",
+      "text": "fr_fables/fr_fables_0115.txt",
+      "size_kb": 714
+    },
+    {
+      "id": "fr_fables_0116",
+      "title": "16 - Le serpent et la lime",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0116.mp3",
+      "text": "fr_fables/fr_fables_0116.txt",
+      "size_kb": 793
+    },
+    {
+      "id": "fr_fables_0117",
+      "title": "17 - Le liÃÂÃÂÃÂÃÂ¨vre et la perdrix",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0117.mp3",
+      "text": "fr_fables/fr_fables_0117.txt",
+      "size_kb": 964
+    },
+    {
+      "id": "fr_fables_0119",
+      "title": "19 - Le lion s'en allant en guerre",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0119.mp3",
+      "text": "fr_fables/fr_fables_0119.txt",
+      "size_kb": 869
+    },
+    {
+      "id": "fr_fables_0118",
+      "title": "18 - L'Aigle et le hibou",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0118.mp3",
+      "text": "fr_fables/fr_fables_0118.txt",
+      "size_kb": 1417
+    },
+    {
+      "id": "fr_fables_0120",
+      "title": "20 - L'ours et les deux compagnons",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0120.mp3",
+      "text": "fr_fables/fr_fables_0120.txt",
+      "size_kb": 1407
+    },
+    {
+      "id": "fr_fables_0121",
+      "title": "21 - L'ÃÂÃÂÃÂÃÂne vÃÂÃÂÃÂÃÂªtu de la peau du lion",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0121.mp3",
+      "text": "fr_fables/fr_fables_0121.txt",
+      "size_kb": 678
+    },
+    {
+      "id": "fr_fables_0124",
+      "title": "03 - Le Loup plaidant contre le Renard par-devant le Singe",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0124.mp3",
+      "text": "fr_fables/fr_fables_0124.txt",
+      "size_kb": 746
+    },
+    {
+      "id": "fr_fables_0088",
+      "title": "08 - L'Aigle et l'Escarbot",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0088.mp3",
+      "text": "fr_fables/fr_fables_0088.txt",
+      "size_kb": 1773
+    },
+    {
+      "id": "fr_fables_0082",
+      "title": "02 - Conseil tenu par les Rats",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0082.mp3",
+      "text": "fr_fables/fr_fables_0082.txt",
+      "size_kb": 1091
+    },
+    {
+      "id": "fr_fables_0129",
+      "title": "08 - L'Aigle et l'Escarbot",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0129.mp3",
+      "text": "fr_fables/fr_fables_0129.txt",
+      "size_kb": 1347
+    },
+    {
+      "id": "fr_fables_0130",
+      "title": "09 - Le Lion et le Moucheron",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0130.mp3",
+      "text": "fr_fables/fr_fables_0130.txt",
+      "size_kb": 1117
+    },
+    {
+      "id": "fr_fables_0131",
+      "title": "10 - L'ÃÂÃÂÃÂÃÂne chargÃÂÃÂÃÂÃÂ© d'ÃÂÃÂÃÂÃÂ©ponges et l'ÃÂÃÂÃÂÃÂne chargÃÂÃÂÃÂÃÂ© de sel",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0131.mp3",
+      "text": "fr_fables/fr_fables_0131.txt",
+      "size_kb": 1191
+    },
+    {
+      "id": "fr_fables_0132",
+      "title": "11 - Le Lion et le Rat",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0132.mp3",
+      "text": "fr_fables/fr_fables_0132.txt",
+      "size_kb": 908
+    },
+    {
+      "id": "fr_fables_0133",
+      "title": "12 - La Colombe et la Fourmi",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0133.mp3",
+      "text": "fr_fables/fr_fables_0133.txt",
+      "size_kb": 774
+    },
+    {
+      "id": "fr_fables_0122",
+      "title": "01 - Contre ceux qui ont le goÃÂÃÂÃÂÃÂ»t difficile",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0122.mp3",
+      "text": "fr_fables/fr_fables_0122.txt",
+      "size_kb": 1378
+    },
+    {
+      "id": "fr_fables_0134",
+      "title": "13 - L'Astrologue qui se laisse tomber dans un puits",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0134.mp3",
+      "text": "fr_fables/fr_fables_0134.txt",
+      "size_kb": 1194
+    },
+    {
+      "id": "fr_fables_0123",
+      "title": "02 - Conseil tenu par les Rats",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0123.mp3",
+      "text": "fr_fables/fr_fables_0123.txt",
+      "size_kb": 946
+    },
+    {
+      "id": "fr_fables_0135",
+      "title": "14 - Le LiÃÂÃÂÃÂÃÂ¨vre et les Grenouilles",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0135.mp3",
+      "text": "fr_fables/fr_fables_0135.txt",
+      "size_kb": 1216
+    },
+    {
+      "id": "fr_fables_0136",
+      "title": "15 - Le Coq et le Renard",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0136.mp3",
+      "text": "fr_fables/fr_fables_0136.txt",
+      "size_kb": 1150
+    },
+    {
+      "id": "fr_fables_0137",
+      "title": "16 - Le Corbeau voulant imiter l'Aigle",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0137.mp3",
+      "text": "fr_fables/fr_fables_0137.txt",
+      "size_kb": 1185
+    },
+    {
+      "id": "fr_fables_0138",
+      "title": "17 - Le Paon se plaignant ÃÂÃÂÃÂÃÂ  Junon",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0138.mp3",
+      "text": "fr_fables/fr_fables_0138.txt",
+      "size_kb": 1186
+    },
+    {
+      "id": "fr_fables_0139",
+      "title": "18 - La Chatte mÃÂÃÂÃÂÃÂ©tamorphosÃÂÃÂÃÂÃÂ©e en Femme",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0139.mp3",
+      "text": "fr_fables/fr_fables_0139.txt",
+      "size_kb": 900
+    },
+    {
+      "id": "fr_fables_0092",
+      "title": "12 - La Colombe et la Fourmi",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0092.mp3",
+      "text": "fr_fables/fr_fables_0092.txt",
+      "size_kb": 743
+    },
+    {
+      "id": "fr_fables_0127",
+      "title": "06 - L'Oiseau blessÃÂÃÂÃÂÃÂ© d'une flÃÂÃÂÃÂÃÂ¨che",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0127.mp3",
+      "text": "fr_fables/fr_fables_0127.txt",
+      "size_kb": 691
+    },
+    {
+      "id": "fr_fables_0084",
+      "title": "04 - Les Deux Taureaux et une Grenouille",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0084.mp3",
+      "text": "fr_fables/fr_fables_0084.txt",
+      "size_kb": 736
+    },
+    {
+      "id": "fr_fables_0145",
+      "title": "04 - Les Grenouilles qui demandent un Roi",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0145.mp3",
+      "text": "fr_fables/fr_fables_0145.txt",
+      "size_kb": 1161
+    },
+    {
+      "id": "fr_fables_0143",
+      "title": "02 - Les Membres et lÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂEstomac",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0143.mp3",
+      "text": "fr_fables/fr_fables_0143.txt",
+      "size_kb": 1469
+    },
+    {
+      "id": "fr_fables_0086",
+      "title": "06 - L'Oiseau blesse d’une fleche",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0086.mp3",
+      "text": "fr_fables/fr_fables_0086.txt",
+      "size_kb": 555
+    },
+    {
+      "id": "fr_fables_0144",
+      "title": "03 - Le Loup devenu Berger",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0144.mp3",
+      "text": "fr_fables/fr_fables_0144.txt",
+      "size_kb": 761
+    },
+    {
+      "id": "fr_fables_0128",
+      "title": "07 - La Lice et sa Compagne",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0128.mp3",
+      "text": "fr_fables/fr_fables_0128.txt",
+      "size_kb": 597
+    },
+    {
+      "id": "fr_fables_0090",
+      "title": "10 - L'Ane charge d’eponges, et l’Ane charge de sel",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0090.mp3",
+      "text": "fr_fables/fr_fables_0090.txt",
+      "size_kb": 1087
+    },
+    {
+      "id": "fr_fables_0146",
+      "title": "05 - Le Renard et le Bouc",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0146.mp3",
+      "text": "fr_fables/fr_fables_0146.txt",
+      "size_kb": 798
+    },
+    {
+      "id": "fr_fables_0125",
+      "title": "04 - Les Deux Taureaux et une Grenouille",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0125.mp3",
+      "text": "fr_fables/fr_fables_0125.txt",
+      "size_kb": 934
+    },
+    {
+      "id": "fr_fables_0141",
+      "title": "20 - Testament expliquÃÂÃÂÃÂÃÂ© par ÃÂÃÂÃÂÃÂsope",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0141.mp3",
+      "text": "fr_fables/fr_fables_0141.txt",
+      "size_kb": 1935
+    },
+    {
+      "id": "fr_fables_0140",
+      "title": "19 - Le Lion et l'ÃÂÃÂÃÂÃÂne chassant",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0140.mp3",
+      "text": "fr_fables/fr_fables_0140.txt",
+      "size_kb": 841
+    },
+    {
+      "id": "fr_fables_0089",
+      "title": "09 - Le Lion et le Moucheron",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0089.mp3",
+      "text": "fr_fables/fr_fables_0089.txt",
+      "size_kb": 1234
+    },
+    {
+      "id": "fr_fables_0142",
+      "title": "01 - Le Meunier, son Fils et lÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂne",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0142.mp3",
+      "text": "fr_fables/fr_fables_0142.txt",
+      "size_kb": 2020
+    },
+    {
+      "id": "fr_fables_0126",
+      "title": "05 - La Chauve-Souris et les Deux Belettes",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0126.mp3",
+      "text": "fr_fables/fr_fables_0126.txt",
+      "size_kb": 886
+    },
+    {
+      "id": "fr_fables_0147",
+      "title": "06 - LÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂAigle, la Laie et la Chatte",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0147.mp3",
+      "text": "fr_fables/fr_fables_0147.txt",
+      "size_kb": 1153
+    },
+    {
+      "id": "fr_fables_0148",
+      "title": "07 - LÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂIvrogne et sa Femme",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0148.mp3",
+      "text": "fr_fables/fr_fables_0148.txt",
+      "size_kb": 769
+    },
+    {
+      "id": "fr_fables_0152",
+      "title": "11 - Le Renard et les Raisins",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0152.mp3",
+      "text": "fr_fables/fr_fables_0152.txt",
+      "size_kb": 414
+    },
+    {
+      "id": "fr_fables_0150",
+      "title": "09 - Le Loup et la Cigogne",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0150.mp3",
+      "text": "fr_fables/fr_fables_0150.txt",
+      "size_kb": 535
+    },
+    {
+      "id": "fr_fables_0149",
+      "title": "08 - La Goutte et l'AraignÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©e",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0149.mp3",
+      "text": "fr_fables/fr_fables_0149.txt",
+      "size_kb": 1164
+    },
+    {
+      "id": "fr_fables_0154",
+      "title": "13 - Les Loups et les Brebis",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0154.mp3",
+      "text": "fr_fables/fr_fables_0154.txt",
+      "size_kb": 805
+    },
+    {
+      "id": "fr_fables_0156",
+      "title": "15 - PhilomÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¨le et PrognÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0156.mp3",
+      "text": "fr_fables/fr_fables_0156.txt",
+      "size_kb": 755
+    },
+    {
+      "id": "fr_fables_0155",
+      "title": "14 - Le Lion devenu vieux",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0155.mp3",
+      "text": "fr_fables/fr_fables_0155.txt",
+      "size_kb": 617
+    },
+    {
+      "id": "fr_fables_0153",
+      "title": "12 - Le Cygne et le Cuisinier",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0153.mp3",
+      "text": "fr_fables/fr_fables_0153.txt",
+      "size_kb": 638
+    },
+    {
+      "id": "fr_fables_0157",
+      "title": "16 - La Femme noyÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©e",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0157.mp3",
+      "text": "fr_fables/fr_fables_0157.txt",
+      "size_kb": 1093
+    },
+    {
+      "id": "fr_fables_0158",
+      "title": "17 - La Belette entrÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©e dans un grenier",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0158.mp3",
+      "text": "fr_fables/fr_fables_0158.txt",
+      "size_kb": 731
+    },
+    {
+      "id": "fr_fables_0159",
+      "title": "18 - Le Chat et un vieux Rat",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0159.mp3",
+      "text": "fr_fables/fr_fables_0159.txt",
+      "size_kb": 1368
+    },
+    {
+      "id": "fr_fables_0151",
+      "title": "10 - Le Lion abattu par l'Homme",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0151.mp3",
+      "text": "fr_fables/fr_fables_0151.txt",
+      "size_kb": 427
+    },
+    {
+      "id": "fr_fables_0160",
+      "title": "01 - Le Bucheron et Mercure",
+      "genre": "fr_fables",
+      "audio": "fr_fables/fr_fables_0160.mp3",
+      "text": "fr_fables/fr_fables_0160.txt",
+      "size_kb": 2020
     }
   ]
 }
