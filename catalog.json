@@ -10,6 +10,11 @@
       "id": "fr_fables",
       "title": "Fables de La Fontaine",
       "count": 80
+    },
+    {
+      "id": "fr_contes",
+      "title": "Contes pour Enfants",
+      "count": 70
     }
   ],
   "tracks": [
@@ -1284,6 +1289,566 @@
       "audio": "fr_fables/fr_fables_0160.mp3",
       "text": "fr_fables/fr_fables_0160.txt",
       "size_kb": 2020
+    },
+    {
+      "id": "fr_contes_0171",
+      "title": "12 - L'origine de l'homme (conte slovène)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0171.mp3",
+      "text": "fr_contes/fr_contes_0171.txt",
+      "size_kb": 780
+    },
+    {
+      "id": "fr_contes_0172",
+      "title": "13 - L'esprit du mort (conte polonais)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0172.mp3",
+      "text": "fr_contes/fr_contes_0172.txt",
+      "size_kb": 3651
+    },
+    {
+      "id": "fr_contes_0163",
+      "title": "03 - Le Petit Poucet russe (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0163.mp3",
+      "text": "fr_contes/fr_contes_0163.txt",
+      "size_kb": 2517
+    },
+    {
+      "id": "fr_contes_0164",
+      "title": "04 - La mauvaise femme (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0164.mp3",
+      "text": "fr_contes/fr_contes_0164.txt",
+      "size_kb": 2340
+    },
+    {
+      "id": "fr_contes_0168",
+      "title": "09 - Blanche-Neige (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0168.mp3",
+      "text": "fr_contes/fr_contes_0168.txt",
+      "size_kb": 4573
+    },
+    {
+      "id": "fr_contes_0170",
+      "title": "11 - Le langage des animaux (conte bulgare)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0170.mp3",
+      "text": "fr_contes/fr_contes_0170.txt",
+      "size_kb": 4180
+    },
+    {
+      "id": "fr_contes_0169",
+      "title": "10 - La Baba-Iaga (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0169.mp3",
+      "text": "fr_contes/fr_contes_0169.txt",
+      "size_kb": 2806
+    },
+    {
+      "id": "fr_contes_0162",
+      "title": "02 - La table, la musette et le sac (conte bohème)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0162.mp3",
+      "text": "fr_contes/fr_contes_0162.txt",
+      "size_kb": 7642
+    },
+    {
+      "id": "fr_contes_0161",
+      "title": "01 - Une drachme de langue (conte serbe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0161.mp3",
+      "text": "fr_contes/fr_contes_0161.txt",
+      "size_kb": 7587
+    },
+    {
+      "id": "fr_contes_0166",
+      "title": "06 - La gelée, le soleil et le vent (conte de la Russie Blanche)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0166.mp3",
+      "text": "fr_contes/fr_contes_0166.txt",
+      "size_kb": 917
+    },
+    {
+      "id": "fr_contes_0167",
+      "title": "07 - Le berger et le dragon (conte slovaque)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0167.mp3",
+      "text": "fr_contes/fr_contes_0167.txt",
+      "size_kb": 6104
+    },
+    {
+      "id": "fr_contes_0165",
+      "title": "05 - La fille du doge (conte dalmate)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0165.mp3",
+      "text": "fr_contes/fr_contes_0165.txt",
+      "size_kb": 10539
+    },
+    {
+      "id": "fr_contes_0174",
+      "title": "15 - La montre enchantée (conte bohème)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0174.mp3",
+      "text": "fr_contes/fr_contes_0174.txt",
+      "size_kb": 6015
+    },
+    {
+      "id": "fr_contes_0173",
+      "title": "14 - La misère (conte polonais)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0173.mp3",
+      "text": "fr_contes/fr_contes_0173.txt",
+      "size_kb": 2060
+    },
+    {
+      "id": "fr_contes_0175",
+      "title": "16 - Le poisson d'or (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0175.mp3",
+      "text": "fr_contes/fr_contes_0175.txt",
+      "size_kb": 4123
+    },
+    {
+      "id": "fr_contes_0176",
+      "title": "17 - Le bâton enchanté (conte bohème)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0176.mp3",
+      "text": "fr_contes/fr_contes_0176.txt",
+      "size_kb": 4743
+    },
+    {
+      "id": "fr_contes_0177",
+      "title": "18 - Le loup nigaud (conte de la Petite Russie)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0177.mp3",
+      "text": "fr_contes/fr_contes_0177.txt",
+      "size_kb": 3886
+    },
+    {
+      "id": "fr_contes_0180",
+      "title": "21 - L'heureux berger (conte bohème)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0180.mp3",
+      "text": "fr_contes/fr_contes_0180.txt",
+      "size_kb": 4635
+    },
+    {
+      "id": "fr_contes_0178",
+      "title": "19 - L'oeil qui rit et l'oeil qui pleure ou Le renard boiteux (conte serbe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0178.mp3",
+      "text": "fr_contes/fr_contes_0178.txt",
+      "size_kb": 4056
+    },
+    {
+      "id": "fr_contes_0182",
+      "title": "23 - La danse du diable (conte polonais)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0182.mp3",
+      "text": "fr_contes/fr_contes_0182.txt",
+      "size_kb": 1727
+    },
+    {
+      "id": "fr_contes_0181",
+      "title": "22 - Ne forçons point notre talent (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0181.mp3",
+      "text": "fr_contes/fr_contes_0181.txt",
+      "size_kb": 3490
+    },
+    {
+      "id": "fr_contes_0183",
+      "title": "24 - L'aumône (conte polonais)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0183.mp3",
+      "text": "fr_contes/fr_contes_0183.txt",
+      "size_kb": 2671
+    },
+    {
+      "id": "fr_contes_0184",
+      "title": "25 - Les deux frères (conte slovaque)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0184.mp3",
+      "text": "fr_contes/fr_contes_0184.txt",
+      "size_kb": 3858
+    },
+    {
+      "id": "fr_contes_0185",
+      "title": "26 - La paresse punie (conte bulgare)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0185.mp3",
+      "text": "fr_contes/fr_contes_0185.txt",
+      "size_kb": 768
+    },
+    {
+      "id": "fr_contes_0186",
+      "title": "27 - Le cheveu merveilleux (conte serbe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0186.mp3",
+      "text": "fr_contes/fr_contes_0186.txt",
+      "size_kb": 2452
+    },
+    {
+      "id": "fr_contes_0187",
+      "title": "28 - Le renard et le loup (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0187.mp3",
+      "text": "fr_contes/fr_contes_0187.txt",
+      "size_kb": 2163
+    },
+    {
+      "id": "fr_contes_0192",
+      "title": "33 - La recette du soldat (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0192.mp3",
+      "text": "fr_contes/fr_contes_0192.txt",
+      "size_kb": 1096
+    },
+    {
+      "id": "fr_contes_0188",
+      "title": "29 - Le chat et le renard (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0188.mp3",
+      "text": "fr_contes/fr_contes_0188.txt",
+      "size_kb": 2958
+    },
+    {
+      "id": "fr_contes_0189",
+      "title": "30 - Le nigaud (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0189.mp3",
+      "text": "fr_contes/fr_contes_0189.txt",
+      "size_kb": 1566
+    },
+    {
+      "id": "fr_contes_0193",
+      "title": "01 - &Agrave; Mademoiselle",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0193.mp3",
+      "text": "fr_contes/fr_contes_0193.txt",
+      "size_kb": 1157
+    },
+    {
+      "id": "fr_contes_0190",
+      "title": "31 - Le langage des oiseaux (conte russe)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0190.mp3",
+      "text": "fr_contes/fr_contes_0190.txt",
+      "size_kb": 2321
+    },
+    {
+      "id": "fr_contes_0196",
+      "title": "04 - La Barbe bleue",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0196.mp3",
+      "text": "fr_contes/fr_contes_0196.txt",
+      "size_kb": 5187
+    },
+    {
+      "id": "fr_contes_0194",
+      "title": "02 - Le petit Chaperon rouge",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0194.mp3",
+      "text": "fr_contes/fr_contes_0194.txt",
+      "size_kb": 2413
+    },
+    {
+      "id": "fr_contes_0195",
+      "title": "03 - Les F&eacute;es",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0195.mp3",
+      "text": "fr_contes/fr_contes_0195.txt",
+      "size_kb": 2671
+    },
+    {
+      "id": "fr_contes_0197",
+      "title": "05 - La Belle au Bois dormant",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0197.mp3",
+      "text": "fr_contes/fr_contes_0197.txt",
+      "size_kb": 8590
+    },
+    {
+      "id": "fr_contes_0198",
+      "title": "06 - Le Ma&icirc;tre Chat, ou le Chat bott&eacute;",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0198.mp3",
+      "text": "fr_contes/fr_contes_0198.txt",
+      "size_kb": 4469
+    },
+    {
+      "id": "fr_contes_0201",
+      "title": "09 - Le petit Poucet",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0201.mp3",
+      "text": "fr_contes/fr_contes_0201.txt",
+      "size_kb": 9541
+    },
+    {
+      "id": "fr_contes_0200",
+      "title": "08 - Riquet &agrave; la Houpe",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0200.mp3",
+      "text": "fr_contes/fr_contes_0200.txt",
+      "size_kb": 6665
+    },
+    {
+      "id": "fr_contes_0199",
+      "title": "07 - Cendrillon, ou la petite Pantoufle de verre",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0199.mp3",
+      "text": "fr_contes/fr_contes_0199.txt",
+      "size_kb": 5991
+    },
+    {
+      "id": "fr_contes_0204",
+      "title": "03 - Les nains magiques",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0204.mp3",
+      "text": "fr_contes/fr_contes_0204.txt",
+      "size_kb": 2716
+    },
+    {
+      "id": "fr_contes_0205",
+      "title": "04 - La princesse au petit pois",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0205.mp3",
+      "text": "fr_contes/fr_contes_0205.txt",
+      "size_kb": 1437
+    },
+    {
+      "id": "fr_contes_0203",
+      "title": "02 - Le petit chaperon rouge",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0203.mp3",
+      "text": "fr_contes/fr_contes_0203.txt",
+      "size_kb": 2794
+    },
+    {
+      "id": "fr_contes_0206",
+      "title": "05 - Le chat botte",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0206.mp3",
+      "text": "fr_contes/fr_contes_0206.txt",
+      "size_kb": 4305
+    },
+    {
+      "id": "fr_contes_0202",
+      "title": "01 - Tom Pouce",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0202.mp3",
+      "text": "fr_contes/fr_contes_0202.txt",
+      "size_kb": 5817
+    },
+    {
+      "id": "fr_contes_0207",
+      "title": "06 - Le renard et le chat",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0207.mp3",
+      "text": "fr_contes/fr_contes_0207.txt",
+      "size_kb": 1851
+    },
+    {
+      "id": "fr_contes_0191",
+      "title": "32 - Long, Large et Clairvoyant (conte bohème)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0191.mp3",
+      "text": "fr_contes/fr_contes_0191.txt",
+      "size_kb": 9643
+    },
+    {
+      "id": "fr_contes_0210",
+      "title": "09 - Les coureurs",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0210.mp3",
+      "text": "fr_contes/fr_contes_0210.txt",
+      "size_kb": 3575
+    },
+    {
+      "id": "fr_contes_0208",
+      "title": "07 - Le vilain petit canard",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0208.mp3",
+      "text": "fr_contes/fr_contes_0208.txt",
+      "size_kb": 8326
+    },
+    {
+      "id": "fr_contes_0211",
+      "title": "10 - Le petit patre",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0211.mp3",
+      "text": "fr_contes/fr_contes_0211.txt",
+      "size_kb": 1640
+    },
+    {
+      "id": "fr_contes_0213",
+      "title": "12 - La douce bouillie",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0213.mp3",
+      "text": "fr_contes/fr_contes_0213.txt",
+      "size_kb": 2000
+    },
+    {
+      "id": "fr_contes_0215",
+      "title": "14 - Les fees",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0215.mp3",
+      "text": "fr_contes/fr_contes_0215.txt",
+      "size_kb": 3767
+    },
+    {
+      "id": "fr_contes_0209",
+      "title": "08 - Cendrillon",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0209.mp3",
+      "text": "fr_contes/fr_contes_0209.txt",
+      "size_kb": 6149
+    },
+    {
+      "id": "fr_contes_0217",
+      "title": "16 - Le stoique soldat de plomb",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0217.mp3",
+      "text": "fr_contes/fr_contes_0217.txt",
+      "size_kb": 4601
+    },
+    {
+      "id": "fr_contes_0212",
+      "title": "11 - Les habits neufs du grand-duc",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0212.mp3",
+      "text": "fr_contes/fr_contes_0212.txt",
+      "size_kb": 5361
+    },
+    {
+      "id": "fr_contes_0220",
+      "title": "20 - La Dame Holle",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0220.mp3",
+      "text": "fr_contes/fr_contes_0220.txt",
+      "size_kb": 3050
+    },
+    {
+      "id": "fr_contes_0179",
+      "title": "20 - La bavarde (conte de la Petite Russie)",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0179.mp3",
+      "text": "fr_contes/fr_contes_0179.txt",
+      "size_kb": 3001
+    },
+    {
+      "id": "fr_contes_0219",
+      "title": "19 - Petit frere et petite soeur",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0219.mp3",
+      "text": "fr_contes/fr_contes_0219.txt",
+      "size_kb": 6826
+    },
+    {
+      "id": "fr_contes_0218",
+      "title": "18 - La table l'ane et le baton merveilleux",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0218.mp3",
+      "text": "fr_contes/fr_contes_0218.txt",
+      "size_kb": 9937
+    },
+    {
+      "id": "fr_contes_0221",
+      "title": "01 - La cafetière - Conte fantastique",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0221.mp3",
+      "text": "fr_contes/fr_contes_0221.txt",
+      "size_kb": 9011
+    },
+    {
+      "id": "fr_contes_0226",
+      "title": "08 - De l'obésité en littérature",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0226.mp3",
+      "text": "fr_contes/fr_contes_0226.txt",
+      "size_kb": 4781
+    },
+    {
+      "id": "fr_contes_0223",
+      "title": "04 - Le garde national réfractaire",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0223.mp3",
+      "text": "fr_contes/fr_contes_0223.txt",
+      "size_kb": 10788
+    },
+    {
+      "id": "fr_contes_0222",
+      "title": "02 - Laquelle des deux - Histoire perplexe",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0222.mp3",
+      "text": "fr_contes/fr_contes_0222.txt",
+      "size_kb": 8318
+    },
+    {
+      "id": "fr_contes_0214",
+      "title": "13 - Cinq dans une cosse de pois",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0214.mp3",
+      "text": "fr_contes/fr_contes_0214.txt",
+      "size_kb": 3859
+    },
+    {
+      "id": "fr_contes_0227",
+      "title": "01 - Préface",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0227.mp3",
+      "text": "fr_contes/fr_contes_0227.txt",
+      "size_kb": 1822
+    },
+    {
+      "id": "fr_contes_0224",
+      "title": "05 - Deux acteurs pour un rôle - Conte",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0224.mp3",
+      "text": "fr_contes/fr_contes_0224.txt",
+      "size_kb": 10756
+    },
+    {
+      "id": "fr_contes_0229",
+      "title": "03 - Le lutins de Rennes",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0229.mp3",
+      "text": "fr_contes/fr_contes_0229.txt",
+      "size_kb": 2839
+    },
+    {
+      "id": "fr_contes_0225",
+      "title": "06 - Une visite nocturne",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0225.mp3",
+      "text": "fr_contes/fr_contes_0225.txt",
+      "size_kb": 5318
+    },
+    {
+      "id": "fr_contes_0230",
+      "title": "04 - Les deux amans",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0230.mp3",
+      "text": "fr_contes/fr_contes_0230.txt",
+      "size_kb": 6982
+    },
+    {
+      "id": "fr_contes_0228",
+      "title": "02 - La grange du diable",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0228.mp3",
+      "text": "fr_contes/fr_contes_0228.txt",
+      "size_kb": 9762
+    },
+    {
+      "id": "fr_contes_0216",
+      "title": "15 - Les musiciens de la ville de Breme",
+      "genre": "fr_contes",
+      "audio": "fr_contes/fr_contes_0216.mp3",
+      "text": "fr_contes/fr_contes_0216.txt",
+      "size_kb": 3790
     }
   ]
 }
